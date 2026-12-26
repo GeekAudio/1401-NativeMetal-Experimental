@@ -1,0 +1,52 @@
+1401 NativeMetal Experimental
+Independent, source-only research snapshot based on GeekAudio r13.
+Required Notice: Copyright (c) 2026 NullMoth Systems (https://nullmothsystems.com)
+
+Baseline and distribution terms
+  https://github.com/GeekAudio/nvidia-macos-driver/tree/28037681da3f59ad98d42c9d94cee1f295d70c6c
+  https://github.com/nullmoth/nvidia-macos-driver/tree/v3.4.1
+  LICENSE preserves PolyForm Noncommercial 1.0.0 and the required notice.
+  These are the terms for the r13-derived work with experimental changes.
+  licenses/r13-NOTICE preserves the full original attribution record. Its
+  package inventory describes upstream, not the contents of this export.
+  The two helper headers in plugin/ are unmodified r13 source files.
+  This is an independent publication. No upstream pull request is intended.
+
+Mesa
+  https://gitlab.freedesktop.org/mesa/mesa/-/tree/fec8830e9c94b1d67f3d8469467d5529fb2978cd
+  licenses/Mesa-license.rst and licenses/Mesa-MIT.txt
+  Copyright © 2022 Collabora, Ltd.
+  Copyright © 2022 Collabora Ltd. and Red Hat Inc.
+  Copyright © 2024 Collabora Ltd. and Red Hat Inc.
+  Copyright 2023 Advanced Micro Devices, Inc.
+  Copyright 2018 Intel Corporation
+  Copyright 2025 Alyssa Rosenzweig
+  Copyright 2026 Valve Corporation
+  native/air/build_backend_layout.c retains the original MIT header.
+  reference/m1 documents the r13 NVK shader upload adaptation.
+  native/m2a/nvkmd/owner extracts selected queue and resource routines
+  from the caller's r13-patched Mesa tree at build time. See the function
+  map in tests/native-m2a/nvkmd/owner/README.md and sources/mesa-inputs.txt.
+  Retain applicable source headers and licenses with derived material.
+  The r13 patch authors retain their rights in their respective changes.
+
+NVIDIA
+  https://github.com/NVIDIA/open-gpu-kernel-modules/tree/610.57.04
+  licenses/NVIDIA-610-COPYING.txt
+  licenses/NVIDIA-open-gpu-kernel-modules-COPYING.txt (r13 inventory)
+  The build references the r13-patched 610.57.04 SDK. The 620.70.06
+  kernel and GSP implementation were reviewed separately. No NVIDIA
+  kernel, SDK tree, firmware or compiled NVIDIA code is redistributed.
+  Individual file headers control the terms for their respective files.
+  licenses/mickys-nvenc-LICENSE.txt retains the r13 MIT attribution for
+  the resource-management reference. No encoder package is included.
+
+Related design references only
+  https://github.com/lzhoang2801/NVDriver (BSD-3-Clause)
+  https://github.com/UniXNU/NativeMetal (BSD-2-Clause-Patent)
+  No source files from these projects are included.
+
+External tools and datasets
+  Apple SDKs and Metal tools, the r13 AIR decoder and LLVM runtime,
+  Mesa and NVIDIA checkouts and Vulkan headers are external inputs.
+  No change to third-party licensing is intended or granted.

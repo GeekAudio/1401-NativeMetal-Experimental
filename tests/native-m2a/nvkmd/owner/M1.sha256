@@ -1,0 +1,15 @@
+e35f85db6458a3e4736f050ff42d720b39bbff9debe6b50c11e753b3ac2ecc3d  deps/mesa/VERSION
+1dbf40ace1429d49e53ce9fe3156097caa256de0e4435a7f495acc66ab095db2  deps/mesa/src/nouveau/vulkan/nvkmd/nvrm/nvkmd_nvrm_dev.c
+7f8b8e475a4070645d8dcf1893523771effbda25f101978399453907629493d0  deps/mesa/src/nouveau/vulkan/nvk_private.h
+258cb2dd31f02dc95c651fb39f87f5085d1dcfcd5257c4b319e15cfff9a741d5  deps/ogkm/version.mk
+fc7b3cd104dff893157ef3379b2056dae67c891fcdc7b31dc1446d309da8a8eb  deps/mesa/src/nouveau/vulkan/nvkmd/nvkmd.h
+a909b8c147212a97c09e77300a15dbc72b31482529f445813a48527afd476911  deps/mesa/src/nouveau/vulkan/nvkmd/nvrm/nvkmd_nvrm.h
+30bdfa968add942ca56f1461730088c8e7e3263acd9dc9d7cd625c1e0f536304  deps/mesa/src/nouveau/vulkan/nvkmd/nvrm/nvkmd_nvrm_ctx.c
+97b1224c45375a687da15921ce8ecc90c7ec8f83f1f3f0b77808db2fc11d5b0f  deps/mesa/src/nouveau/vulkan/nvkmd/nvrm/nvkmd_nvrm_mem.c
+3c698053bf979a8f72c102a10e5a181d9b618ff8e39e8f182baa718785404cc9  deps/mesa/src/nouveau/vulkan/nvkmd/nvrm/nvkmd_nvrm_va.c
+89810d0c6040ee8c73ed381ac9c22b5488b3849414f7c8a2f452143495811d45  deps/mesa/src/nouveau/vulkan/nvkmd/nvrm/nvkmd_nvrm_pdev.c
+c665d170df76ea4b10d83504359da631fbcd724f604aa01081eaa7fa09bc385d  deps/mesa/src/nouveau/vulkan/nvkmd/nvrm/nvRmApi.c
+d8545de990890ef5ee7f9512e4f3c75b294bdd1bdf9d219e82e4a8e5eb6643f9  deps/mesa/src/nouveau/vulkan/nvkmd/nvrm/nvrm_xnu.c
+440bf724efc368064b3c58d5c6503b91331f0234a1835151fccfa176b9973f40  deps/ogkm/src/common/sdk/nvidia/inc/ctrl/ctrl0080/ctrl0080fifo.h
+11228344ef57ddb8e648b95b774eb3aaf6da3675c918f0d0dd1353fc12faf6da  deps/ogkm/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080fifo.h
+31a4a2c3340c120c9da93bbd7570cce59fd85a015880aa154eb521e5251b0bc9  deps/ogkm/src/nvidia/src/kernel/gpu/fifo/kernel_fifo_ctrl.c
